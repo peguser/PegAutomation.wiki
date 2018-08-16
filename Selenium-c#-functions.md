@@ -16,11 +16,11 @@
     using OpenQA.Selenium.Edge;
     IWebDriver driver = new EdgeDriver();
 
-### Setting window size,maximize
-// Maximize window 
+## Setting window size,maximize
+### // Maximize window 
 driver.Manage().Window.Maximize();
 
-**// set window size**
+### // set window size
 driver.Manage().Window.Size = new Size(480, 320);
 
 * Wait conditions[Explicit wait,Implicit wait]
