@@ -17,7 +17,7 @@
     IWebDriver driver = new EdgeDriver();
 
 ### Setting window size,maximize
-**// Maximize window **
+// Maximize window 
 driver.Manage().Window.Maximize();
 
 **// set window size**
