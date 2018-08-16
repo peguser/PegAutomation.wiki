@@ -7,6 +7,7 @@ public is the most common access specifier in C# . It can be access from anywher
    `{
     }`
 * Usage of static keyword
+* Data types in C#
 * Inheritance
 * Object creation and calling a method
 * Optional arguments
