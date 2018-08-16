@@ -6,5 +6,5 @@
 
 [Selenium c# syntax](https://github.com/saiparth/PegAutomation/wiki/Selenium-c%23-functions)
 
-[commands to chekin](https://github.com/saiparth/PegAutomation/wiki/Git-and-Sourcetree)
+[commands to chek in](https://github.com/saiparth/PegAutomation/wiki/Git-and-Sourcetree)
 
