@@ -91,24 +91,102 @@
     use foreach loop to iterate over every element in case of tables,list of items etc..
 
 ## Click functions
+    driver.FindElements(By.XPath("//*[@id='editor']")).click();
+    var ele=driver.FindElements(By.XPath("//*[@id='editor']"));
+    ele.click();
+    new Actions(WebDriver).Click(ele).Perform();
 
 ## Type functions(text and keys)
+    driver.FindElement(by).SendKeys("text");
+    driver.FindElement(by).SendKeys(Keys.Enter);
 
 ## Dropdown
+    var element=driver.FindElements(By.XPath("//*[@id='editor']"));
+    string value="";
+    new SelectElement(element).SelectByText(value);
+    new SelectElement(WebDriver.FindElement(by)).SelectByText(value);
+    new SelectElement(WebDriver.FindElement(by)).SelectByIndex(indexValue);
 
 ## Actions class[Drag and Drop,Mouse hover,Multiple actions]
+    //drag and drop,both should be webelemtns
+    new Actions(WebDriver).DragAndDrop(sourceElementLocation, targetElementLocation).Perform();
+    //using coordinates
+    new Actions(WebDriver).DragAndDropToOffset(sourceElementLocation, offsetX, offsetY).Perform();
+    new Actions(WebDriver).ClickAndHold(destination).MoveToElement(target).Release(target).Build().Perform();
 
 ## JavaScript executor
+    //to click
+    var element=driver.FindElements(By.XPath("//*[@id='editor']"));
+    ((IJavaScriptExecutor)WebDriver).ExecuteScript("arguments[0].click();", element);
+    //any Js can be injected as param with or without element
+    var title= (string)((IJavaScriptExecutor)WebDriver).ExecuteScript("return document.title");
 
 ## Handling alerts
+     WebDriverWait wait = new WebDriverWait(WebDriver, TimeSpan.FromSeconds(timeOut));
+     IAlert alert = wait.Until(drv => drv.SwitchTo().Alert());
+     alert.Accept();
+     alert.Dismiss();
+     var AlertText=alert.Text;
 
 ## Window switching
+    //Switch To Last Opened Window
+    WebDriver.SwitchTo().Window(WebDriver.WindowHandles.ToList().Last());
+    //Switch To Default Window
+    WebDriver.SwitchTo().Window(WebDriver.WindowHandles.First());
+    //Switch to window by its title
+ protected void SwitchToWindow(string windowName, int timeOut = -1)
+        {
+            bool windowFound = false;
+            if (timeOut == -1)
+            {
+                timeOut = this._waitTimeOut;
+            }
+
+            Stopwatch stopWatch = new Stopwatch();
+            stopWatch.Start();
+            try
+            {
+
+                while (stopWatch.Elapsed.TotalSeconds < timeOut)
+                {
+                    List<String> allWindows = WebDriver.WindowHandles.ToList();
+                    string winsname = "";
+
+
+                    foreach (String wins in allWindows)
+                    {
+
+                        //bool title = base.IsElementDisplayedInPage(By.TagName("title"),false, 60);
+
+
+                        winsname = WebDriver.SwitchTo().Window(wins).Title;
+
+                        if (winsname == windowName)
+                        {
+                            windowFound = true;
+                            WebDriver.SwitchTo().Window(wins);
+                            break;
+                        }
+
+
+
+                    }
+                    if (windowFound) break;
+                }
+                stopWatch.Stop();
+            }
+
+            catch (Exception e)
+            {
+                Console.WriteLine(e.Message);
+            }
+        }
 
 ## Frame switching
-
-## Handling selenium exceptions
-
-## Working with broken images and links
+    driver.SwitchTo().Frame(frameName);
+    driver.SwitchTo().Frame(webElement);
+    driver.SwitchTo().Frame(nameAttributeValue);
+    driver.SwitchTo().Frame(indexNumber);
 
 
 
