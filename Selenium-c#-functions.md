@@ -1,6 +1,6 @@
 * launching browser
 
-// NuGet: Selenium.WebDriver.ChromeDriver
+### *  NuGet: Selenium.WebDriver.ChromeDriver
     `using OpenQA.Selenium.Chrome; `
     `IWebDriver driver = new ChromeDriver(); `
 * `// NuGet: Selenium.Mozilla.Firefox.Webdriver `
