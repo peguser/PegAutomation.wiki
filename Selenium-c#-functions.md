@@ -1,18 +1,18 @@
-* launching browser
+## Launching browser
 
-### *  NuGet: Selenium.WebDriver.ChromeDriver
+###  NuGet: Selenium.WebDriver.ChromeDriver
     `using OpenQA.Selenium.Chrome; `
     `IWebDriver driver = new ChromeDriver(); `
-### * `// NuGet: Selenium.Mozilla.Firefox.Webdriver `
+### `// NuGet: Selenium.Mozilla.Firefox.Webdriver `
     `using OpenQA.Selenium.Firefox; `
     `IWebDriver driver = new FirefoxDriver(); `
-### * `// NuGet: Selenium.WebDriver.PhantomJS `
+### `// NuGet: Selenium.WebDriver.PhantomJS `
     `using OpenQA.Selenium.PhantomJS; `
     `IWebDriver driver = new PhantomJSDriver(); `
-### * `// NuGet: Selenium.WebDriver.IEDriver `
+### `// NuGet: Selenium.WebDriver.IEDriver `
     `using OpenQA.Selenium.IE; `
     `IWebDriver driver = new InternetExplorerDriver(); `
-### * `// NuGet: Selenium.WebDriver.EdgeDriver `
+### `// NuGet: Selenium.WebDriver.EdgeDriver `
     `using OpenQA.Selenium.Edge; I`
     `WebDriver driver = new EdgeDriver(); `
 
