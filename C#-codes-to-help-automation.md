@@ -1,11 +1,12 @@
 ## Write syntax and examples for following
 * Access modifiers
-**Public **-
+### Public
 public is the most common access specifier in C# . It can be access from anywhere, that means there is no restriction on accessibility. The scope of the accessibility is inside class as well as outside. The type or member can be accessed by any other code in the same assembly or another assembly that references it.
 
-    `public class test`
-   `{
-    }`
+    public class test
+    {
+    }
+
 * Usage of static keyword
 * Data types in C#
 * Inheritance
