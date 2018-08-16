@@ -80,16 +80,34 @@
     driver.FindElement(By.XPath("//*[@id='editor']"));
 
 ## Working With Multiple elements
+	driver.FindElements(By.ClassName("className")); 
+	driver.FindElements(By.CssSelector("css")); 
+	driver.FindElements(By.Id("id")); 
+	driver.FindElements(By.LinkText("text")); 
+	driver.FindElements(By.Name("name")); 
+	driver.FindElements(By.PartialLinkText("pText")); 
+	driver.FindElements(By.TagName("input")); 
+	driver.FindElements(By.XPath("//*[@id='editor']"));
+    use foreach loop to iterate over every element in case of tables,list of items etc..
 
 ## Click functions
+
 ## Type functions(text and keys)
+
 ## Dropdown
+
 ## Actions class[Drag and Drop,Mouse hover,Multiple actions]
+
 ## JavaScript executor
+
 ## Handling alerts
+
 ## Window switching
+
 ## Frame switching
+
 ## Handling selenium exceptions
+
 ## Working with broken images and links
 
 
