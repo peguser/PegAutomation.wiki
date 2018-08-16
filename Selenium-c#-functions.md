@@ -63,19 +63,34 @@
             return element.Displayed ? element : null;
         }`
 
-* Browser Navigation
-* Finding Elements
-* Working With Multiple elements
-* Click functions
-* Type functions(text and keys)
-* Dropdown
-* Actions class[Drag and Drop,Mouse hover,Multiple actions]
-* JavaScript executor
-* Handling alerts
-* Window switching
-* Frame switching
-* Handling selenium exceptions
-* Working with broken images and links
+## Browser Navigation
+    // Navigation history 
+    driver.Navigate().Back(); 
+    driver.Navigate().Refresh(); 
+    driver.Navigate().Forward();
+
+## Finding Elements
+    driver.FindElement(By.ClassName("className")); 
+    driver.FindElement(By.CssSelector("css")); 
+    driver.FindElement(By.Id("id")); 
+    driver.FindElement(By.LinkText("text")); 
+    driver.FindElement(By.Name("name")); 
+    driver.FindElement(By.PartialLinkText("pText")); 
+    driver.FindElement(By.TagName("input")); 
+    driver.FindElement(By.XPath("//*[@id='editor']"));
+
+## Working With Multiple elements
+
+## Click functions
+## Type functions(text and keys)
+## Dropdown
+## Actions class[Drag and Drop,Mouse hover,Multiple actions]
+## JavaScript executor
+## Handling alerts
+## Window switching
+## Frame switching
+## Handling selenium exceptions
+## Working with broken images and links
 
 
 
