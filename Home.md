@@ -4,3 +4,5 @@
 
 [C# basics](https://github.com/saiparth/PegAutomation/wiki/C%23-codes-to-help-automation)
 
+[Selenium c# syntax](https://github.com/saiparth/PegAutomation/wiki/Selenium-c%23-functions)
+
