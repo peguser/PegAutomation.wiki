@@ -8,3 +8,7 @@
 
 [commands to chek in](https://github.com/saiparth/PegAutomation/wiki/Git-and-Sourcetree)
 
+[How to write XPath](https://github.com/saiparth/PegAutomation/wiki/How-to-write-Xpath)
+
+
+
