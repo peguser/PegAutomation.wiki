@@ -1,5 +1,11 @@
 ### Tell git who you are
-    git config --global user.name "parthaf22@gmail.com"
+    git config --global user.name "name"
+
+### start empty repo
+    git init
+
+### start empty repo
+    git clone https://github.com/saiparth/MyApi.git
 
 ### Create Branch where -b stands for create new branch
     git checkout -b Demo
