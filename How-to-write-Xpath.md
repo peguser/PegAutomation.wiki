@@ -12,7 +12,7 @@ Tagname: Tagname of the particular node.
 Attribute: Attribute name of the node.
 Value: Value of the attribute.
 
-`**1) Basic XPath:**`
+**1) Basic XPath:**
 Xpath=//input[@name='uid']
 Xpath=//input[@type='text']				
 Xpath=	//label[@id='message23']
