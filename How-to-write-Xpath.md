@@ -12,7 +12,7 @@ Tagname: Tagname of the particular node.
 Attribute: Attribute name of the node.
 Value: Value of the attribute.
 
-**1) Basic XPath:**
+# **1) Basic XPath:**
 
 Xpath=//input[@name='uid']
 
@@ -28,11 +28,18 @@ Xpath=//a[@href='http://demo.guru99.com/']
 
 Xpath= //img[@src='//cdn.guru99.com/images/home/java.png']
 
-**2) Using Contains:**
-Xpath=//*[contains(@type,'sub')]  
-Xpath=.//*[contains(@name,'btn')]
-Xpath=//*[contains(@id,'message')]	
+# **2) Using Contains:**
 
-**3) Using OR & AND:**
+Xpath=//*[contains(@type,'sub')]  
+
+Xpath=.//*[contains(@name,'btn')]
+
+Xpath=//*[contains(@id,'message')]
+	
+
+# **3) Using OR & AND:**
+
 Xpath=//*[@type='submit' OR @name='btnReset']
+
 Xpath=//input[@type='submit' and @name='btnLogin']
+
