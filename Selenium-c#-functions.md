@@ -16,6 +16,12 @@
     using OpenQA.Selenium.Edge;
     IWebDriver driver = new EdgeDriver();
 
+## App. Config File
+
+### <specFlow>
+    <unitTestProvider name="MsTest"/>
+  </specFlow>
+
 ## Setting window size,maximize
 
 ### Maximize window 
