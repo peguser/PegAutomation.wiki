@@ -19,9 +19,9 @@
 ## App. Config File
 
 ### Write Unit Test Cases in C# using MsTest Framework
-  <specFlow>
+    <specFlow>
     <unitTestProvider name="MsTest"/>
-  </specFlow>
+    </specFlow>
 
 ## Setting window size,maximize
 
