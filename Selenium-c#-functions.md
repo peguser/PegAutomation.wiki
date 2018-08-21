@@ -16,12 +16,16 @@
     using OpenQA.Selenium.Edge;
     IWebDriver driver = new EdgeDriver();
 
-## App. Config File
+## App.config File
 
 ### Write Unit Test Cases in C# using MsTest Framework
     <specFlow>
     <unitTestProvider name="MsTest"/>
     </specFlow>
+
+### Use App.config key value in Class or step Definition file
+    using System.Configuration;
+    string url = ConfigurationManager.AppSettings["Google"];
 
 ## Setting window size,maximize
 
