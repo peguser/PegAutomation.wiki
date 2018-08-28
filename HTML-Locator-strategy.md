@@ -23,7 +23,9 @@
 	IWebElement login_form = driver.FindById('loginForm');
 	
 ### Locating by Name
-	Use this when you know name attribute of an element. With this strategy, the first element with the name attribute value matching the location will be returned. If no element has a matching name attribute, a NoSuchElementException will be raised.
+    Use this when you know name attribute of an element. With this strategy, the first element with the name attribute 
+    value matching the location will be returned. If no element has a matching name attribute, a NoSuchElementException 
+    will be raised.
 
 	For instance, consider this page source:
 
@@ -45,9 +47,18 @@
 	IWebElement continue = driver.FindByName('continue')
 	
 ### Locating by XPath
-	XPath is the language used for locating nodes in an XML document. As HTML can be an implementation of XML (XHTML), Selenium users can leverage this powerful language to target elements in their web applications. XPath extends beyond (as well as supporting) the simple methods of locating by id or name attributes, and opens up all sorts of new possibilities such as locating the third checkbox on the page.
-	One of the main reasons for using XPath is when you don’t have a suitable id or name attribute for the element you wish to locate. You can use XPath to either locate the element in absolute terms (not advised), or relative to an element that does have an id or name attribute. XPath locators can also be used to specify elements via attributes other than id and name.
-	Absolute XPaths contain the location of all elements from the root (html) and as a result are likely to fail with only the slightest adjustment to the application. By finding a nearby element with an id or name attribute (ideally a parent element) you can locate your target element based on the relationship. This is much less likely to change and can make your tests more robust.
+	XPath is the language used for locating nodes in an XML document. As HTML can be an implementation of XML (XHTML), 
+    Selenium users can leverage this powerful language to target elements in their web applications. XPath extends beyond 
+    (as well as supporting) the simple methods of locating by id or name attributes, and opens up all sorts of new 
+    possibilities such as locating the third checkbox on the page.
+	One of the main reasons for using XPath is when you don’t have a suitable id or name attribute for the element you 
+    wish to locate. You can use XPath to either locate the element in absolute terms (not advised), or relative to an 
+    element that does have an id or name attribute. XPath locators can also be used to specify elements via attributes 
+    other than id and name.
+	Absolute XPaths contain the location of all elements from the root (html) and as a result are likely to fail with 
+    only the slightest adjustment to the application. By finding a nearby element with an id or name attribute (ideally a 
+    parent element) you can locate your target element based on the relationship. This is much less likely to change and 
+    can make your tests more robust.
 
 	<html>
 	<body>
@@ -84,7 +95,9 @@
 	Fourth input child element of the form element with attribute named id and value loginForm
 	
 ### Locating Hyperlinks by Link Text
-	Use this when you know link text used within an anchor tag. With this strategy, the first element with the link text value matching the location will be returned. If no element has a matching link text attribute, a NoSuchElementException will be raised.
+	Use this when you know link text used within an anchor tag. With this strategy, the first element with the link 
+    text value matching the location will be returned. If no element has a matching link text attribute, a 
+    NoSuchElementException will be raised.
 
 	<html>
 	<body>
@@ -99,7 +112,8 @@
 	var continue_link = driver.FindBPartialLinkText('Conti')
 	
 ### Locating Elements by Tag Name
-	Use this when you want to locate an element by tag name. With this strategy, the first element with the given tag name will be returned. If no element has a matching tag name, a NoSuchElementException will be raised.
+	Use this when you want to locate an element by tag name. With this strategy, the first element with the given tag 
+    name will be returned. If no element has a matching tag name, a NoSuchElementException will be raised.
 
 	<html>
 	<body>
@@ -111,7 +125,9 @@
 	var heading1 = driver.FindByTagName('h1')
 	
 ### Locating Elements by Class Name
-	Use this when you want to locate an element by class attribute name. With this strategy, the first element with the matching class attribute name will be returned. If no element has a matching class attribute name, a NoSuchElementException will be raised.
+	Use this when you want to locate an element by class attribute name. With this strategy, the first element with 
+    the matching class attribute name will be returned. If no element has a matching class attribute name, a 
+    NoSuchElementException will be raised.
 
 	<html>
 	<body>
@@ -123,7 +139,9 @@
 	var content = driver.FindByClassName('content')
 	
 ### Locating Elements by CSS Selectors
-	Use this when you want to locate an element by CSS selector syntax. With this strategy, the first element with the matching CSS selector will be returned. If no element has a matching CSS selector, a NoSuchElementException will be raised.
+	Use this when you want to locate an element by CSS selector syntax. With this strategy, the first element with the 
+    matching CSS selector will be returned. If no element has a matching CSS selector, a NoSuchElementException will be 
+    raised.
 
 	<html>
 	<body>
