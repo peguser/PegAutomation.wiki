@@ -1,4 +1,4 @@
-# Please refer framework custom methods to identify elements.
+## Please refer framework custom methods to identify elements.
 
 
 ### Locating by Id
@@ -108,7 +108,7 @@
 	</body>
 	<html>
 	The heading (h1) element can be located like this:
-	var heading1 = driver.find_element_by_tag_name('h1')
+	var heading1 = driver.FindByTagName('h1')
 	
 ### Locating Elements by Class Name
 	Use this when you want to locate an element by class attribute name. With this strategy, the first element with the matching class attribute name will be returned. If no element has a matching class attribute name, a NoSuchElementException will be raised.
@@ -120,7 +120,7 @@
 	<html>
 	The “p” element can be located like this:
 
-	var content = driver.find_element_by_class_name('content')
+	var content = driver.FindByClassName('content')
 	
 ### Locating Elements by CSS Selectors
 	Use this when you want to locate an element by CSS selector syntax. With this strategy, the first element with the matching CSS selector will be returned. If no element has a matching CSS selector, a NoSuchElementException will be raised.
@@ -131,4 +131,4 @@
 	</body>
 	<html>
 	The “p” element can be located like this:
-	var content = driver.find_element_by_css_selector('p.content')
+	var content = driver.FindByCssSelector('p.content')
