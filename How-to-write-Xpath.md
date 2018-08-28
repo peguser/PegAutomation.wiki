@@ -86,3 +86,14 @@ XPath expression select nodes or list of nodes on the basis of attributes like I
 	h) Descendant:
 	Selects the descendants of the current node as shown in the below screen.
 	//*[@id='rt-feature']//descendant::a
+
+### Predicates
+
+	If you want to select last node and if size is changin dynamically then use following.
+	//tr[last()]	
+
+	Selects the last but one  element
+	//tr[last()-1]
+
+	similar examples
+	/bookstore/book[position()<3]
